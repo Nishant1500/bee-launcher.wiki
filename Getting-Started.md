@@ -2,7 +2,7 @@
 
 Great! The details below will help you get the project up and running locally on your computer so you can make changes and push them up to our repository.
 
-## Get It Up Running
+#### Get It Up Running
 
 Whether you want to help build the original, or use it for educational purpose, you need to get a copy working on your computer. The steps below will get you there. It's a little bit of an involved process, but it doesn't take too long, and you only have to do it once. : )
 
