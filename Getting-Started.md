@@ -24,8 +24,22 @@ Whether you want to help build the original, or use it for educational purpose, 
 
 1. Navigate to the folder you'd like to copy the code to by using the `cd` command.
 
-2. Clone the repository (i.e. copy the code) from where it's hosted online. Do this by entering `$ git clone git@github.com:codeforboston/______.git` at the command line.  This will create a folder named `____` that contains the code.
+2. Clone the repository (i.e. copy the code) from where it's hosted online. Do this by entering `$ git clone https://github.com/Nishant1500/bee-launcher.git` at the command line.  This will create a folder named `bee-launcher` that contains the code.
 
-3. Open the folder you just downloaded using your favorite text editor. (We use [Sublime Text](http://www.sublimetext.com/).)
+3. Open the folder you just downloaded and start modifying the code with your favorite text editor. (I use [Visual Studio Code](https://code.visualstudio.com/).)
 
 ### Installing dependencies
+
+```console
+> npm install
+```
+Or
+```console
+> npm I
+```
+
+##### Start The Application By Using The Following
+
+```
+> npm start
+```
