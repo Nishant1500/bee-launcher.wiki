@@ -2,7 +2,7 @@ Welcome to the [Bee Launcher](https://github.com/Nishant1500/bee-launcher/) Wiki
 
 <p align="center">
 <img src="https://www.bee-launcher.ga/img/logo.png" width="64" height="64"><br>
-<a">Bee Launcher</a>
+<a>Bee Launcher</a>
 </p>
 <br>
 
@@ -20,4 +20,6 @@ Choose a topic from the contents:
 
 **Donate On IssueHunt.io**
 
-[![IssueHunt.io](https://media.discordapp.net/attachments/928562867375050816/937393481171750942/imageonline-co-roundcorner.png)](https://issuehunt.io/r/Nishant1500/bee-launcher)
+<a href="https://issuehunt.io/r/Nishant1500/bee-launcher">
+<img width="404px" height="202px" alt="IssueHunt.io" src="https://media.discordapp.net/attachments/928562867375050816/937393481171750942/imageonline-co-roundcorner.png">
+</a>
