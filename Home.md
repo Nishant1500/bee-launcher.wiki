@@ -21,5 +21,5 @@ Choose a topic from the contents:
 **Donate On IssueHunt.io**
 
 <a href="https://issuehunt.io/r/Nishant1500/bee-launcher">
-<img width="404px" height="202px" alt="IssueHunt.io" src="https://media.discordapp.net/attachments/928562867375050816/937393481171750942/imageonline-co-roundcorner.png">
+<img alt="IssueHunt.io" src="https://media.discordapp.net/attachments/928562867375050816/937393481171750942/imageonline-co-roundcorner.png">
 </a>
