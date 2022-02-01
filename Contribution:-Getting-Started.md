@@ -30,16 +30,16 @@ Whether you want to help build the original, or use it for educational purpose, 
 
 ### Installing dependencies
 
-```console
+```shell
 > npm install
 ```
 Or
-```console
+```shell
 > npm I
 ```
 
 ##### Start The Application By Using The Following
 
-```
+```shell
 > npm start
 ```
