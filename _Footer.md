@@ -1,1 +1,1 @@
-Copyright © 2021 [Bee Launcher](https://github.com/Nishant1500/bee-launcher/)
+Copyright © 2022 [Bee Launcher](https://github.com/Nishant1500/bee-launcher/)
